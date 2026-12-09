@@ -1,0 +1,176 @@
+/* SEÇÃO DE PRODUTOS */
+
+.produtos {
+    padding: 30px 25px;
+}
+
+
+/* TÍTULO DA SEÇÃO */
+
+.titulo-secao {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    margin-bottom: 25px;
+}
+
+.titulo-secao h2 {
+    color: #ff5722;
+    font-size: 25px;
+}
+
+.titulo-secao a {
+    background-color: #ff5722;
+    color: white;
+
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+
+    padding: 6px 12px;
+    border-radius: 5px;
+}
+
+
+/* ORGANIZAÇÃO DOS CARDS */
+
+.lista-produtos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+
+/* CARD INDIVIDUAL */
+
+.card-produto {
+    background-color: white;
+    border-radius: 15px;
+
+    padding: 18px;
+    position: relative;
+
+    transition: 0.3s;
+}
+
+
+/* EFEITO DO CARD */
+
+.card-produto:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+
+/* ETIQUETA DE DESCONTO */
+
+.desconto {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+
+    background-color: #f4511e;
+    color: white;
+
+    padding: 6px 10px;
+    border-radius: 8px;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* IMAGEM DO PRODUTO */
+
+.imagem-produto {
+    width: 100%;
+    height: 190px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 15px;
+
+    background-color: #fafafa;
+    border-radius: 10px;
+}
+
+.imagem-produto img {
+    width: 90%;
+    height: 90%;
+
+    object-fit: contain;
+}
+
+
+/* FRETE GRÁTIS */
+
+.frete {
+    display: inline-block;
+
+    background-color: #e5f3eb;
+    color: #278354;
+
+    padding: 5px 8px;
+    border-radius: 5px;
+
+    font-size: 11px;
+    font-weight: bold;
+
+    margin-bottom: 10px;
+}
+
+
+/* NOME DO PRODUTO */
+
+.card-produto h3 {
+    font-size: 15px;
+    font-weight: normal;
+
+    line-height: 1.4;
+    height: 42px;
+
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+
+/* AVALIAÇÃO */
+
+.avaliacao {
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.avaliacao small {
+    color: #555;
+    font-size: 12px;
+}
+
+
+/* PREÇOS */
+
+.preco-antigo {
+    color: #999;
+    text-decoration: line-through;
+
+    font-size: 12px;
+}
+
+.preco {
+    color: #278354;
+
+    font-size: 24px;
+    font-weight: bold;
+
+    margin: 5px 0;
+}
+
+.parcelamento {
+    color: #666;
+    font-size: 11px;
+}

@@ -1,0 +1,101 @@
+/* RODAPÉ DA LOJA */
+
+.rodape {
+    background-color: #202020;
+    color: white;
+
+    margin-top: 40px;
+    padding: 40px 25px 0;
+}
+
+
+/* CONTEÚDO DO RODAPÉ */
+
+.conteudo-rodape {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 35px;
+
+    max-width: 1400px;
+    margin: 0 auto;
+
+    padding-bottom: 35px;
+}
+
+
+/* COLUNAS */
+
+.coluna-rodape {
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+
+/* TÍTULOS */
+
+.coluna-rodape h3 {
+    color: #ff5722;
+
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+
+/* TEXTOS */
+
+.coluna-rodape p {
+    color: #cccccc;
+
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* LINKS */
+
+.coluna-rodape a {
+    color: #cccccc;
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+    transition: 0.3s;
+}
+
+
+/* EFEITO DOS LINKS */
+
+.coluna-rodape a:hover {
+    color: #ff5722;
+
+    padding-left: 5px;
+}
+
+
+/* PARTE INFERIOR */
+
+.parte-inferior {
+    border-top: 1px solid #444444;
+
+    padding: 20px 0;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 15px;
+}
+
+
+/* TEXTOS INFERIORES */
+
+.parte-inferior p {
+    color: #999999;
+
+    font-size: 12px;
+}

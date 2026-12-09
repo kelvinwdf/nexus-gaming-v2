@@ -1,0 +1,368 @@
+/* TABLETS E TELAS MENORES */
+
+@media (max-width: 1000px) {
+
+    .lista-produtos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+}
+
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+
+    .cabecalho {
+        flex-wrap: wrap;
+    }
+
+    .pesquisa {
+        order: 3;
+        flex-basis: 100%;
+    }
+
+    .acoes {
+        gap: 12px;
+    }
+
+    .usuario span {
+        display: none;
+    }
+
+    .menu {
+        justify-content: center;
+    }
+
+    .menu a {
+        font-size: 12px;
+    }
+
+    .produtos {
+        padding: 20px 12px;
+    }
+
+    .lista-produtos {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .card-produto {
+        padding: 10px;
+    }
+
+    .imagem-produto {
+        height: 130px;
+    }
+
+    .card-produto h3 {
+        font-size: 13px;
+    }
+
+    .preco {
+        font-size: 19px;
+    }
+
+}
+
+
+/* RESPONSIVIDADE DO BANNER */
+
+@media (max-width: 1000px) {
+
+    .banner {
+        padding: 25px;
+    }
+
+    .conteudo-banner h1 {
+        font-size: 26px;
+    }
+
+    .lista-categorias {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* RESPONSIVIDADE PARA CELULARES */
+
+@media (max-width: 600px) {
+
+    .banner {
+        margin: 15px 12px;
+        padding: 25px 20px;
+
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .conteudo-banner h1 {
+        font-size: 24px;
+    }
+
+    .imagem-banner {
+        width: 100%;
+        height: 180px;
+
+        margin-top: 20px;
+    }
+
+    .categorias {
+        padding: 15px 12px 25px;
+    }
+
+    .lista-categorias {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .card-categoria img {
+        height: 110px;
+    }
+
+    .card-categoria h3 {
+        font-size: 13px;
+    }
+
+}
+
+
+/* RESPONSIVIDADE DAS OFERTAS */
+
+@media (max-width: 1000px) {
+
+    .lista-ofertas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+
+    .ofertas {
+        padding: 20px 12px;
+    }
+
+    .titulo-ofertas h2 {
+        font-size: 21px;
+    }
+
+    .lista-ofertas {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .card-oferta {
+        padding: 10px;
+    }
+
+    .imagem-oferta {
+        height: 130px;
+    }
+
+    .card-oferta h3 {
+        font-size: 13px;
+    }
+
+    .preco-oferta {
+        font-size: 19px;
+    }
+
+    .botao-oferta {
+        font-size: 11px;
+        padding: 9px 5px;
+    }
+
+}
+
+
+
+/* RESPONSIVIDADE DO RODAPÉ */
+
+@media (max-width: 1000px) {
+
+    .conteudo-rodape {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+
+    .rodape {
+        padding: 30px 18px 0;
+    }
+
+    .conteudo-rodape {
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 30px 20px;
+    }
+
+    .coluna-rodape h3 {
+        font-size: 14px;
+    }
+
+    .coluna-rodape p,
+    .coluna-rodape a {
+        font-size: 12px;
+    }
+
+    .parte-inferior {
+        flex-direction: column;
+
+        text-align: center;
+
+        gap: 10px;
+    }
+
+}
+
+
+/* =================================
+   RESPONSIVIDADE - PERIFÉRICOS
+================================= */
+
+@media (max-width: 1000px) {
+
+    .area-categoria {
+        grid-template-columns: 200px minmax(0, 1fr);
+        gap: 15px;
+    }
+
+    .grade-produtos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+
+    .pagina-perifericos {
+        padding: 18px 12px;
+    }
+
+    .titulo-categoria h1 {
+        font-size: 22px;
+    }
+
+    .area-categoria {
+        grid-template-columns: 1fr;
+    }
+
+    .filtros {
+        padding: 15px;
+    }
+
+    .grupo-filtro {
+        gap: 10px;
+    }
+
+    .cabecalho-listagem {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .cabecalho-listagem h2 {
+        font-size: 18px;
+    }
+
+    .cabecalho-listagem select {
+        width: 100%;
+    }
+
+    .grade-produtos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .produto-categoria {
+        padding: 10px;
+        min-width: 0;
+    }
+
+    .imagem-produto-categoria {
+        height: 125px;
+    }
+
+    .produto-categoria h3 {
+        font-size: 12px;
+    }
+
+    .produto-categoria .preco-atual {
+        font-size: 18px;
+    }
+
+    .botao-produto {
+        font-size: 10px;
+    }
+
+}
+
+/* =================================
+   RESPONSIVIDADE - PRODUTO
+================================= */
+
+@media (max-width: 850px) {
+
+    .detalhes-produto {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria-produto {
+        min-height: 350px;
+    }
+
+    .galeria-produto img {
+        height: 320px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .pagina-produto {
+        padding: 15px 12px;
+    }
+
+    .galeria-produto {
+        min-height: 280px;
+        padding: 15px;
+    }
+
+    .galeria-produto img {
+        height: 250px;
+    }
+
+    .informacoes-produto {
+        padding: 20px;
+    }
+
+    .informacoes-produto h1 {
+        font-size: 21px;
+    }
+
+    .precos-produto h2 {
+        font-size: 28px;
+    }
+
+    .botao-comprar {
+        padding: 14px;
+    }
+
+}
